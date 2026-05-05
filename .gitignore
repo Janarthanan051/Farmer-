@@ -1,0 +1,9 @@
+node_modules/
+**/node_modules/
+.env
+.env.*
+!.env.example
+client/build/
+server/uploads/
+money-manager-backend/node_modules/
+money-manager-frontend/node_modules/

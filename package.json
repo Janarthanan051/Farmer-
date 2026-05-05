@@ -1,0 +1,23 @@
+{
+  "name": "farmconnect",
+  "version": "1.0.0",
+  "description": "Platform connecting farmers with truck drivers for land cultivation",
+  "main": "server/server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "simple": "node simple-server.js",
+    "install-server": "cd server && npm install",
+    "install-client": "cd client && npm install",
+    "install-all": "npm run install-server && npm run install-client",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start"
+  },
+  "keywords": ["farming", "logistics", "agriculture", "truck-driver", "cultivation"],
+  "author": "FarmConnect Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}
